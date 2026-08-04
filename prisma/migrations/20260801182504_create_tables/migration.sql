@@ -2,7 +2,7 @@
 CREATE TYPE "UserRole" AS ENUM ('customer', 'sale');
 
 -- CreateEnum
-CREATE TYPE "DeliveryStatus" AS ENUM ('progressing', 'shipped', 'delivered');
+CREATE TYPE "DeliveryStatus" AS ENUM ('processing', 'shipped', 'delivered');
 
 -- CreateTable
 CREATE TABLE "users" (
