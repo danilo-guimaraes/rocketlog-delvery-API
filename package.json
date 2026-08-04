@@ -3,9 +3,14 @@
     "version": "1.0.0",
     "description": "API de entregas de encomendas",
     "main": "index.js",
+    "engines": {
+        "node": ">=18"
+    },
     "scripts": {
         "dev": "tsx watch --require dotenv/config src/server.ts",
-        "test:dev": "NODE_OPTIONS=--experimental-vm-modules npx jest --watchAll --runInBand"
+        "test:dev": "NODE_OPTIONS=--experimental-vm-modules npx jest --watchAll --runInBand",
+        "build": "tsup src --out-dir build",
+        "start": "node build/server.js"
     },
     "author": "Danilo Guimaraes",
     "license": "ISC",
@@ -30,6 +35,7 @@
         "jest": "^30.4.2",
         "prisma": "^5.19.1",
         "supertest": "^7.2.2",
+        "tsup": "^8.5.1",
         "tsx": "^4.23.1",
         "typescript": "^7.0.2"
     }
